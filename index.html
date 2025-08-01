@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shankar P | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom right, #e0eafc, #cfdef3);
+      color: #333;
+    }
+
+    header {
+      position: smooth;
+      top: 0;
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #222;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      color: #666;
+      margin-top: 0.3rem;
+    }
+
+    nav {
+      margin-top: 0.8rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      color: #333;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #007BFF;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    section {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      transition: 0.3s ease;
+    }
+
+    section:hover {
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #111;
+    }
+
+    .about-container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .about-right ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .about-right li {
+      margin-bottom: 0.5rem;
+      color: #444;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .skill-item {
+      width: 85px;
+      text-align: center;
+      padding: 1rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .skill-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .skill-item img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .skill-item p {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .project-card {
+      padding: 1rem;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.05);
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      padding: 1rem;
+      color: #555;
+    }
+
+    a {
+      color: #007BFF;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SHANKAR P</h1>
+    <p class="tagline">Cybersecurity | Data Science | App & Web Developer</p>
+    <nav>
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILL</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#certificate">CERTIFICATE</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>ABOUT ME</h2>
+      <div class="about-container">
+        <p>Hi! I’m Shankar — a tech enthusiast from Chennai with a passion for Cybersecurity and Data Science. I love blending machine learning with interactive design to build smart, user-friendly experiences.</p>
+        <div class="about-right">
+          <ul>
+            <li>🎓 B.Sc. CS (Cyber Security), VISTAS, Chennai (2021–2024)</li>
+            <li>📸 Photographer & Post Production Manager @ Love Struck Photography (May 2024 – Apr 2025)</li>
+            <li>💼 Intern at VCODEZ – Pest Attack Prediction (Apr–Jul 2025)</li>
+            <li>📍 Chennai, India</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>TECHNICAL SKILLS</h2>
+      <div class="skills-grid">
+        <div class="skill-item"><img src="images/python.png"><p>Python</p></div>
+        <div class="skill-item"><img src="images/c++.png"><p>C++</p></div>
+        <div class="skill-item"><img src="images/linux.png"><p>Linux</p></div>
+        <div class="skill-item"><img src="images/html.png"><p>HTML</p></div>
+        <div class="skill-item"><img src="images/css.png"><p>CSS</p></div>
+        <div class="skill-item"><img src="images/java.png"><p>Java</p></div>
+        <div class="skill-item"><img src="images/figma.png"><p>Figma</p></div>
+        <div class="skill-item"><img src="images/nodejs.png"><p>Node.js</p></div>
+        <div class="skill-item"><img src="images/flutter.png"><p>Flutter</p></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>PROJECTS</h2>
+      <div class="project-card">
+        <h3>Pest Attack Prediction</h3>
+        <p>Streamlit-based app predicting pest risk using crop type, season, temperature, and humidity. Achieved ~99.7% accuracy.</p>
+      </div>
+      <div class="project-card">
+        <h3>Food Delivery Time Estimator</h3>
+        <p>Predicts delivery time using Random Forest. Clean Streamlit interface designed for real-world logistics.</p>
+      </div>
+      <div class="project-card">
+        <h3>UI/UX Design Projects</h3>
+        <p>Designed intuitive Figma prototypes focused on modern layout, flow, and accessibility.</p>
+      </div>
+    </section>
+    
+
+    <section id="certificate">
+  <h2>INTERNSHIP CERTIFICATE</h2>
+  <p>I Successfully completed a 3-month internship at <strong>VCODEZ</strong> (April 2025 – July 2025) as a Machine Learning Intern.</p>
+  <p>During this internship, I worked on a real-time <strong>Pest Attack Prediction</strong> project using crop-specific environmental data.</p>
+  <p>This internship strengthened my skills in data science, deployment, and domain-specific problem-solving.</p>
+    </section>
+
+
+    <section id="contact">
+      <h2>CONTACT</h2
+      <p>Email: <a href="mailto:shankarpj21@gmail.com">shankarpj21@gmail.com</a></p>
+      <p>Phone: +91 6369 135 733</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Shankar P. All rights reserved.</p>
+  </footer>
+</body>
+</html>
